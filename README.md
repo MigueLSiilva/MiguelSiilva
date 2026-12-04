@@ -1,16 +1,22 @@
-## Hi there 👋
+# Olá, eu sou Miguel 👋
 
-<!--
-**MigueLSiilva/MiguelSiilva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Ciência da Computação na UFMT , apaixonado por robótica, sistemas embarcados e IA.
+Participo de um **projeto de extensão** em robótica, onde desenvolvemos soluções do zero, do hardware ao software.
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologias
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-7B2CBF?style=for-the-badge&logo=c&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-0B2D5C?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🤖 Meus projetos de robótica
+
+| Projeto | Descrição | Status |
+|---|---|---|
+| [🔧 Fresa CNC](https://github.com/MiguelSiilva/cnc-router-fresa) | Montagem de uma fresa CNC para fabricar as peças do robô agrícola | 🚧 Em andamento |
+| [🌱 Robô Agrícola Terrestre](https://github.com/MiguelSiilva/robo-agricola-terrestre) | Máquina agrícola construída do zero, com sensores e coleta de dados | 🚧 Em andamento |
+| [🐕 Cachorro Robô para Bombeiros](https://github.com/MiguelSiilva/cachorro-robo-bombeiros) | Robô quadrúpede com óculos FPV e IA embarcada | 🚧 Em andamento |
+
+## 📫 Contato
+- LinkedIn: [seu-link]
+- E-mail: [seu-email]
