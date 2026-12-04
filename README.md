@@ -18,7 +18,6 @@ Participo de um **projeto de extensão** em robótica, onde desenvolvemos soluç
 | [🐕 Cachorro Robô para Bombeiros](https://github.com/MiguelSiilva/cachorro-robo-bombeiros) | Robô quadrúpede com óculos FPV e IA embarcada | 🚧 Em andamento |
 
 ## 📫 Contato
-- LinkedIn: [www.linkedin.com/in/
-miguel-pereira-120b65389
-]
+- LinkedIn:[ www.linkedin.com/in/miguel-pereira-120b65389]
+
 - E-mail: [miguel.mxc1@gmail.com]
