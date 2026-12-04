@@ -20,4 +20,3 @@ Participo de um **projeto de extensão** em robótica, onde desenvolvemos soluç
 ## 📫 Contato
 - LinkedIn:[ www.linkedin.com/in/miguel-pereira-120b65389]
 
-- E-mail: [miguel.mxc1@gmail.com]
